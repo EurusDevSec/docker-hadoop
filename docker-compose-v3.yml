@@ -98,7 +98,7 @@ services:
       labels:
         traefik.docker.network: hbase
         traefik.port: 8188
-
+# volums of hadoop_historyserver
 volumes:
   datanode:
   namenode:
